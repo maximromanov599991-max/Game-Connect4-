@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassLibrary/Connect4Logic.csproj" />
+  <Project Path="GameForm/GameForm.csproj" Id="00a817e5-4062-473f-975b-d25eeee3a40f" />
+</Solution>

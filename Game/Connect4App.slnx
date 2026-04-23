@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="ClassLibrary/Connect4Logic.csproj" />
   <Project Path="GameForm/GameForm.csproj" Id="00a817e5-4062-473f-975b-d25eeee3a40f" />
+  <Project Path="Test/Test.csproj" Id="0eee33cc-cefd-409f-89e6-eff0e102c9d3" />
 </Solution>

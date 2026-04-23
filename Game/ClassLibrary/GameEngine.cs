@@ -106,7 +106,7 @@ namespace Connect4Logic
             return count;
         }
 
-        // Геттеры для доступа UI к данным
+        // Доступ интерфейса к данным
         public int GetBoardValue(int r, int c) => board[r, c];
         public int CurrentPlayer => currentPlayer;
         public bool IsGameActive => isGameActive;

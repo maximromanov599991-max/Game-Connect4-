@@ -1,6 +1,4 @@
-﻿//using static System.Net.Mime.MediaTypeNames;
-
-namespace GameForm
+﻿namespace GameForm
 
 {
     partial class Menu
@@ -59,6 +57,7 @@ namespace GameForm
             btnPlay.TabIndex = 1;
             btnPlay.Text = "ИГРАТЬ";
             btnPlay.UseVisualStyleBackColor = false;
+            btnPlay.Click += btnPlay_Click;
             // 
             // btnAbout
             // 
@@ -71,6 +70,7 @@ namespace GameForm
             btnAbout.TabIndex = 2;
             btnAbout.Text = "ОБ ИГРЕ";
             btnAbout.UseVisualStyleBackColor = false;
+            btnAbout.Click += btnAbout_Click;
             // 
             // Menu
             // 

@@ -30,6 +30,26 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Game));
             pnlGameBoard = new Panel();
+            btnCell_5_6 = new Button();
+            btnCell_5_5 = new Button();
+            btnCell_5_4 = new Button();
+            btnCell_5_3 = new Button();
+            btnCell_5_2 = new Button();
+            btnCell_5_1 = new Button();
+            btnCell_5_0 = new Button();
+            btnCell_4_6 = new Button();
+            btnCell_4_5 = new Button();
+            btnCell_4_4 = new Button();
+            btnCell_4_3 = new Button();
+            btnCell_4_2 = new Button();
+            btnCell_4_1 = new Button();
+            btnCell_4_0 = new Button();
+            btnCell_3_6 = new Button();
+            btnCell_3_5 = new Button();
+            btnCell_3_4 = new Button();
+            btnCell_3_3 = new Button();
+            btnCell_3_2 = new Button();
+            btnCell_3_1 = new Button();
             btnCell_3_0 = new Button();
             btnCell_2_6 = new Button();
             btnCell_2_5 = new Button();
@@ -63,26 +83,6 @@
             lblStatus = new Label();
             btnNewGame = new Button();
             btnBackToMenu = new Button();
-            btnCell_3_1 = new Button();
-            btnCell_3_2 = new Button();
-            btnCell_3_3 = new Button();
-            btnCell_3_4 = new Button();
-            btnCell_3_5 = new Button();
-            btnCell_3_6 = new Button();
-            btnCell_4_0 = new Button();
-            btnCell_4_1 = new Button();
-            btnCell_4_2 = new Button();
-            btnCell_4_3 = new Button();
-            btnCell_4_4 = new Button();
-            btnCell_4_5 = new Button();
-            btnCell_4_6 = new Button();
-            btnCell_5_0 = new Button();
-            btnCell_5_1 = new Button();
-            btnCell_5_2 = new Button();
-            btnCell_5_3 = new Button();
-            btnCell_5_4 = new Button();
-            btnCell_5_5 = new Button();
-            btnCell_5_6 = new Button();
             pnlGameBoard.SuspendLayout();
             SuspendLayout();
             // 
@@ -143,6 +143,226 @@
             pnlGameBoard.Name = "pnlGameBoard";
             pnlGameBoard.Size = new Size(494, 460);
             pnlGameBoard.TabIndex = 0;
+            // 
+            // btnCell_5_6
+            // 
+            btnCell_5_6.BackColor = SystemColors.Window;
+            btnCell_5_6.Enabled = false;
+            btnCell_5_6.FlatStyle = FlatStyle.Flat;
+            btnCell_5_6.Location = new Point(422, 388);
+            btnCell_5_6.Name = "btnCell_5_6";
+            btnCell_5_6.Size = new Size(64, 64);
+            btnCell_5_6.TabIndex = 48;
+            btnCell_5_6.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_5_5
+            // 
+            btnCell_5_5.BackColor = SystemColors.Window;
+            btnCell_5_5.Enabled = false;
+            btnCell_5_5.FlatStyle = FlatStyle.Flat;
+            btnCell_5_5.Location = new Point(352, 388);
+            btnCell_5_5.Name = "btnCell_5_5";
+            btnCell_5_5.Size = new Size(64, 64);
+            btnCell_5_5.TabIndex = 47;
+            btnCell_5_5.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_5_4
+            // 
+            btnCell_5_4.BackColor = SystemColors.Window;
+            btnCell_5_4.Enabled = false;
+            btnCell_5_4.FlatStyle = FlatStyle.Flat;
+            btnCell_5_4.Location = new Point(282, 388);
+            btnCell_5_4.Name = "btnCell_5_4";
+            btnCell_5_4.Size = new Size(64, 64);
+            btnCell_5_4.TabIndex = 46;
+            btnCell_5_4.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_5_3
+            // 
+            btnCell_5_3.BackColor = SystemColors.Window;
+            btnCell_5_3.Enabled = false;
+            btnCell_5_3.FlatStyle = FlatStyle.Flat;
+            btnCell_5_3.Location = new Point(212, 388);
+            btnCell_5_3.Name = "btnCell_5_3";
+            btnCell_5_3.Size = new Size(64, 64);
+            btnCell_5_3.TabIndex = 45;
+            btnCell_5_3.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_5_2
+            // 
+            btnCell_5_2.BackColor = SystemColors.Window;
+            btnCell_5_2.Enabled = false;
+            btnCell_5_2.FlatStyle = FlatStyle.Flat;
+            btnCell_5_2.Location = new Point(142, 388);
+            btnCell_5_2.Name = "btnCell_5_2";
+            btnCell_5_2.Size = new Size(64, 64);
+            btnCell_5_2.TabIndex = 44;
+            btnCell_5_2.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_5_1
+            // 
+            btnCell_5_1.BackColor = SystemColors.Window;
+            btnCell_5_1.Enabled = false;
+            btnCell_5_1.FlatStyle = FlatStyle.Flat;
+            btnCell_5_1.Location = new Point(73, 388);
+            btnCell_5_1.Name = "btnCell_5_1";
+            btnCell_5_1.Size = new Size(64, 64);
+            btnCell_5_1.TabIndex = 43;
+            btnCell_5_1.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_5_0
+            // 
+            btnCell_5_0.BackColor = SystemColors.Window;
+            btnCell_5_0.Enabled = false;
+            btnCell_5_0.FlatStyle = FlatStyle.Flat;
+            btnCell_5_0.Location = new Point(3, 388);
+            btnCell_5_0.Name = "btnCell_5_0";
+            btnCell_5_0.Size = new Size(64, 64);
+            btnCell_5_0.TabIndex = 42;
+            btnCell_5_0.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_6
+            // 
+            btnCell_4_6.BackColor = SystemColors.Window;
+            btnCell_4_6.Enabled = false;
+            btnCell_4_6.FlatStyle = FlatStyle.Flat;
+            btnCell_4_6.Location = new Point(423, 321);
+            btnCell_4_6.Name = "btnCell_4_6";
+            btnCell_4_6.Size = new Size(64, 64);
+            btnCell_4_6.TabIndex = 41;
+            btnCell_4_6.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_5
+            // 
+            btnCell_4_5.BackColor = SystemColors.Window;
+            btnCell_4_5.Enabled = false;
+            btnCell_4_5.FlatStyle = FlatStyle.Flat;
+            btnCell_4_5.Location = new Point(352, 321);
+            btnCell_4_5.Name = "btnCell_4_5";
+            btnCell_4_5.Size = new Size(64, 64);
+            btnCell_4_5.TabIndex = 40;
+            btnCell_4_5.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_4
+            // 
+            btnCell_4_4.BackColor = SystemColors.Window;
+            btnCell_4_4.Enabled = false;
+            btnCell_4_4.FlatStyle = FlatStyle.Flat;
+            btnCell_4_4.Location = new Point(282, 321);
+            btnCell_4_4.Name = "btnCell_4_4";
+            btnCell_4_4.Size = new Size(64, 64);
+            btnCell_4_4.TabIndex = 39;
+            btnCell_4_4.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_3
+            // 
+            btnCell_4_3.BackColor = SystemColors.Window;
+            btnCell_4_3.Enabled = false;
+            btnCell_4_3.FlatStyle = FlatStyle.Flat;
+            btnCell_4_3.Location = new Point(212, 321);
+            btnCell_4_3.Name = "btnCell_4_3";
+            btnCell_4_3.Size = new Size(64, 64);
+            btnCell_4_3.TabIndex = 38;
+            btnCell_4_3.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_2
+            // 
+            btnCell_4_2.BackColor = SystemColors.Window;
+            btnCell_4_2.Enabled = false;
+            btnCell_4_2.FlatStyle = FlatStyle.Flat;
+            btnCell_4_2.Location = new Point(142, 321);
+            btnCell_4_2.Name = "btnCell_4_2";
+            btnCell_4_2.Size = new Size(64, 64);
+            btnCell_4_2.TabIndex = 37;
+            btnCell_4_2.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_1
+            // 
+            btnCell_4_1.BackColor = SystemColors.Window;
+            btnCell_4_1.Enabled = false;
+            btnCell_4_1.FlatStyle = FlatStyle.Flat;
+            btnCell_4_1.Location = new Point(72, 321);
+            btnCell_4_1.Name = "btnCell_4_1";
+            btnCell_4_1.Size = new Size(64, 64);
+            btnCell_4_1.TabIndex = 36;
+            btnCell_4_1.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_4_0
+            // 
+            btnCell_4_0.BackColor = SystemColors.Window;
+            btnCell_4_0.Enabled = false;
+            btnCell_4_0.FlatStyle = FlatStyle.Flat;
+            btnCell_4_0.Location = new Point(2, 321);
+            btnCell_4_0.Name = "btnCell_4_0";
+            btnCell_4_0.Size = new Size(64, 64);
+            btnCell_4_0.TabIndex = 35;
+            btnCell_4_0.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_3_6
+            // 
+            btnCell_3_6.BackColor = SystemColors.Window;
+            btnCell_3_6.Enabled = false;
+            btnCell_3_6.FlatStyle = FlatStyle.Flat;
+            btnCell_3_6.Location = new Point(423, 254);
+            btnCell_3_6.Name = "btnCell_3_6";
+            btnCell_3_6.Size = new Size(64, 64);
+            btnCell_3_6.TabIndex = 34;
+            btnCell_3_6.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_3_5
+            // 
+            btnCell_3_5.BackColor = SystemColors.Window;
+            btnCell_3_5.Enabled = false;
+            btnCell_3_5.FlatStyle = FlatStyle.Flat;
+            btnCell_3_5.Location = new Point(352, 254);
+            btnCell_3_5.Name = "btnCell_3_5";
+            btnCell_3_5.Size = new Size(64, 64);
+            btnCell_3_5.TabIndex = 33;
+            btnCell_3_5.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_3_4
+            // 
+            btnCell_3_4.BackColor = SystemColors.Window;
+            btnCell_3_4.Enabled = false;
+            btnCell_3_4.FlatStyle = FlatStyle.Flat;
+            btnCell_3_4.Location = new Point(282, 254);
+            btnCell_3_4.Name = "btnCell_3_4";
+            btnCell_3_4.Size = new Size(64, 64);
+            btnCell_3_4.TabIndex = 32;
+            btnCell_3_4.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_3_3
+            // 
+            btnCell_3_3.BackColor = SystemColors.Window;
+            btnCell_3_3.Enabled = false;
+            btnCell_3_3.FlatStyle = FlatStyle.Flat;
+            btnCell_3_3.Location = new Point(212, 254);
+            btnCell_3_3.Name = "btnCell_3_3";
+            btnCell_3_3.Size = new Size(64, 64);
+            btnCell_3_3.TabIndex = 31;
+            btnCell_3_3.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_3_2
+            // 
+            btnCell_3_2.BackColor = SystemColors.Window;
+            btnCell_3_2.Enabled = false;
+            btnCell_3_2.FlatStyle = FlatStyle.Flat;
+            btnCell_3_2.Location = new Point(142, 254);
+            btnCell_3_2.Name = "btnCell_3_2";
+            btnCell_3_2.Size = new Size(64, 64);
+            btnCell_3_2.TabIndex = 30;
+            btnCell_3_2.UseVisualStyleBackColor = false;
+            // 
+            // btnCell_3_1
+            // 
+            btnCell_3_1.BackColor = SystemColors.Window;
+            btnCell_3_1.Enabled = false;
+            btnCell_3_1.FlatStyle = FlatStyle.Flat;
+            btnCell_3_1.Location = new Point(72, 254);
+            btnCell_3_1.Name = "btnCell_3_1";
+            btnCell_3_1.Size = new Size(64, 64);
+            btnCell_3_1.TabIndex = 29;
+            btnCell_3_1.UseVisualStyleBackColor = false;
             // 
             // btnCell_3_0
             // 
@@ -319,7 +539,6 @@
             btnCell_0_6.Size = new Size(64, 64);
             btnCell_0_6.TabIndex = 13;
             btnCell_0_6.UseVisualStyleBackColor = false;
-            btnCell_0_6.Click += btnCell_0_6_Click;
             // 
             // btnCell_0_5
             // 
@@ -375,7 +594,6 @@
             btnCell_0_1.Size = new Size(64, 64);
             btnCell_0_1.TabIndex = 8;
             btnCell_0_1.UseVisualStyleBackColor = false;
-            btnCell_0_1.Click += btnCell_0_1_Click;
             // 
             // btnCell_0_0
             // 
@@ -400,6 +618,7 @@
             btnCol6.TabIndex = 6;
             btnCol6.Text = "|";
             btnCol6.UseVisualStyleBackColor = false;
+            btnCol6.Click += ColumnButton_Click;
             // 
             // btnCol5
             // 
@@ -413,6 +632,7 @@
             btnCol5.TabIndex = 5;
             btnCol5.Text = "|";
             btnCol5.UseVisualStyleBackColor = false;
+            btnCol5.Click += ColumnButton_Click;
             // 
             // btnCol4
             // 
@@ -426,6 +646,7 @@
             btnCol4.TabIndex = 4;
             btnCol4.Text = "|";
             btnCol4.UseVisualStyleBackColor = false;
+            btnCol4.Click += ColumnButton_Click;
             // 
             // btnCol3
             // 
@@ -439,6 +660,7 @@
             btnCol3.TabIndex = 3;
             btnCol3.Text = "|";
             btnCol3.UseVisualStyleBackColor = false;
+            btnCol3.Click += ColumnButton_Click;
             // 
             // btnCol2
             // 
@@ -452,7 +674,7 @@
             btnCol2.TabIndex = 2;
             btnCol2.Text = "|";
             btnCol2.UseVisualStyleBackColor = false;
-            btnCol2.Click += btnCol2_Click;
+            btnCol2.Click += ColumnButton_Click;
             // 
             // btnCol1
             // 
@@ -466,6 +688,7 @@
             btnCol1.TabIndex = 1;
             btnCol1.Text = "|";
             btnCol1.UseVisualStyleBackColor = false;
+            btnCol1.Click += ColumnButton_Click;
             // 
             // btnCol0
             // 
@@ -480,6 +703,7 @@
             btnCol0.Text = "|";
             btnCol0.TextImageRelation = TextImageRelation.ImageAboveText;
             btnCol0.UseVisualStyleBackColor = false;
+            btnCol0.Click += ColumnButton_Click;
             // 
             // lblCurrentPlayer
             // 
@@ -515,6 +739,7 @@
             btnNewGame.TabIndex = 9;
             btnNewGame.Text = "Новая игра";
             btnNewGame.UseVisualStyleBackColor = false;
+            btnNewGame.Click += btnNewGame_Click;
             // 
             // btnBackToMenu
             // 
@@ -527,228 +752,9 @@
             btnBackToMenu.TabIndex = 10;
             btnBackToMenu.Text = "Выход";
             btnBackToMenu.UseVisualStyleBackColor = false;
+            btnBackToMenu.Click += btnBackToMenu_Click;
             // 
-            // btnCell_3_1
-            // 
-            btnCell_3_1.BackColor = SystemColors.Window;
-            btnCell_3_1.Enabled = false;
-            btnCell_3_1.FlatStyle = FlatStyle.Flat;
-            btnCell_3_1.Location = new Point(72, 254);
-            btnCell_3_1.Name = "btnCell_3_1";
-            btnCell_3_1.Size = new Size(64, 64);
-            btnCell_3_1.TabIndex = 29;
-            btnCell_3_1.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_3_2
-            // 
-            btnCell_3_2.BackColor = SystemColors.Window;
-            btnCell_3_2.Enabled = false;
-            btnCell_3_2.FlatStyle = FlatStyle.Flat;
-            btnCell_3_2.Location = new Point(142, 254);
-            btnCell_3_2.Name = "btnCell_3_2";
-            btnCell_3_2.Size = new Size(64, 64);
-            btnCell_3_2.TabIndex = 30;
-            btnCell_3_2.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_3_3
-            // 
-            btnCell_3_3.BackColor = SystemColors.Window;
-            btnCell_3_3.Enabled = false;
-            btnCell_3_3.FlatStyle = FlatStyle.Flat;
-            btnCell_3_3.Location = new Point(212, 254);
-            btnCell_3_3.Name = "btnCell_3_3";
-            btnCell_3_3.Size = new Size(64, 64);
-            btnCell_3_3.TabIndex = 31;
-            btnCell_3_3.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_3_4
-            // 
-            btnCell_3_4.BackColor = SystemColors.Window;
-            btnCell_3_4.Enabled = false;
-            btnCell_3_4.FlatStyle = FlatStyle.Flat;
-            btnCell_3_4.Location = new Point(282, 254);
-            btnCell_3_4.Name = "btnCell_3_4";
-            btnCell_3_4.Size = new Size(64, 64);
-            btnCell_3_4.TabIndex = 32;
-            btnCell_3_4.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_3_5
-            // 
-            btnCell_3_5.BackColor = SystemColors.Window;
-            btnCell_3_5.Enabled = false;
-            btnCell_3_5.FlatStyle = FlatStyle.Flat;
-            btnCell_3_5.Location = new Point(352, 254);
-            btnCell_3_5.Name = "btnCell_3_5";
-            btnCell_3_5.Size = new Size(64, 64);
-            btnCell_3_5.TabIndex = 33;
-            btnCell_3_5.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_3_6
-            // 
-            btnCell_3_6.BackColor = SystemColors.Window;
-            btnCell_3_6.Enabled = false;
-            btnCell_3_6.FlatStyle = FlatStyle.Flat;
-            btnCell_3_6.Location = new Point(423, 254);
-            btnCell_3_6.Name = "btnCell_3_6";
-            btnCell_3_6.Size = new Size(64, 64);
-            btnCell_3_6.TabIndex = 34;
-            btnCell_3_6.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_0
-            // 
-            btnCell_4_0.BackColor = SystemColors.Window;
-            btnCell_4_0.Enabled = false;
-            btnCell_4_0.FlatStyle = FlatStyle.Flat;
-            btnCell_4_0.Location = new Point(2, 321);
-            btnCell_4_0.Name = "btnCell_4_0";
-            btnCell_4_0.Size = new Size(64, 64);
-            btnCell_4_0.TabIndex = 35;
-            btnCell_4_0.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_1
-            // 
-            btnCell_4_1.BackColor = SystemColors.Window;
-            btnCell_4_1.Enabled = false;
-            btnCell_4_1.FlatStyle = FlatStyle.Flat;
-            btnCell_4_1.Location = new Point(72, 321);
-            btnCell_4_1.Name = "btnCell_4_1";
-            btnCell_4_1.Size = new Size(64, 64);
-            btnCell_4_1.TabIndex = 36;
-            btnCell_4_1.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_2
-            // 
-            btnCell_4_2.BackColor = SystemColors.Window;
-            btnCell_4_2.Enabled = false;
-            btnCell_4_2.FlatStyle = FlatStyle.Flat;
-            btnCell_4_2.Location = new Point(142, 321);
-            btnCell_4_2.Name = "btnCell_4_2";
-            btnCell_4_2.Size = new Size(64, 64);
-            btnCell_4_2.TabIndex = 37;
-            btnCell_4_2.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_3
-            // 
-            btnCell_4_3.BackColor = SystemColors.Window;
-            btnCell_4_3.Enabled = false;
-            btnCell_4_3.FlatStyle = FlatStyle.Flat;
-            btnCell_4_3.Location = new Point(212, 321);
-            btnCell_4_3.Name = "btnCell_4_3";
-            btnCell_4_3.Size = new Size(64, 64);
-            btnCell_4_3.TabIndex = 38;
-            btnCell_4_3.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_4
-            // 
-            btnCell_4_4.BackColor = SystemColors.Window;
-            btnCell_4_4.Enabled = false;
-            btnCell_4_4.FlatStyle = FlatStyle.Flat;
-            btnCell_4_4.Location = new Point(282, 321);
-            btnCell_4_4.Name = "btnCell_4_4";
-            btnCell_4_4.Size = new Size(64, 64);
-            btnCell_4_4.TabIndex = 39;
-            btnCell_4_4.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_5
-            // 
-            btnCell_4_5.BackColor = SystemColors.Window;
-            btnCell_4_5.Enabled = false;
-            btnCell_4_5.FlatStyle = FlatStyle.Flat;
-            btnCell_4_5.Location = new Point(352, 321);
-            btnCell_4_5.Name = "btnCell_4_5";
-            btnCell_4_5.Size = new Size(64, 64);
-            btnCell_4_5.TabIndex = 40;
-            btnCell_4_5.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_4_6
-            // 
-            btnCell_4_6.BackColor = SystemColors.Window;
-            btnCell_4_6.Enabled = false;
-            btnCell_4_6.FlatStyle = FlatStyle.Flat;
-            btnCell_4_6.Location = new Point(423, 321);
-            btnCell_4_6.Name = "btnCell_4_6";
-            btnCell_4_6.Size = new Size(64, 64);
-            btnCell_4_6.TabIndex = 41;
-            btnCell_4_6.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_0
-            // 
-            btnCell_5_0.BackColor = SystemColors.Window;
-            btnCell_5_0.Enabled = false;
-            btnCell_5_0.FlatStyle = FlatStyle.Flat;
-            btnCell_5_0.Location = new Point(3, 388);
-            btnCell_5_0.Name = "btnCell_5_0";
-            btnCell_5_0.Size = new Size(64, 64);
-            btnCell_5_0.TabIndex = 42;
-            btnCell_5_0.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_1
-            // 
-            btnCell_5_1.BackColor = SystemColors.Window;
-            btnCell_5_1.Enabled = false;
-            btnCell_5_1.FlatStyle = FlatStyle.Flat;
-            btnCell_5_1.Location = new Point(73, 388);
-            btnCell_5_1.Name = "btnCell_5_1";
-            btnCell_5_1.Size = new Size(64, 64);
-            btnCell_5_1.TabIndex = 43;
-            btnCell_5_1.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_2
-            // 
-            btnCell_5_2.BackColor = SystemColors.Window;
-            btnCell_5_2.Enabled = false;
-            btnCell_5_2.FlatStyle = FlatStyle.Flat;
-            btnCell_5_2.Location = new Point(142, 388);
-            btnCell_5_2.Name = "btnCell_5_2";
-            btnCell_5_2.Size = new Size(64, 64);
-            btnCell_5_2.TabIndex = 44;
-            btnCell_5_2.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_3
-            // 
-            btnCell_5_3.BackColor = SystemColors.Window;
-            btnCell_5_3.Enabled = false;
-            btnCell_5_3.FlatStyle = FlatStyle.Flat;
-            btnCell_5_3.Location = new Point(212, 388);
-            btnCell_5_3.Name = "btnCell_5_3";
-            btnCell_5_3.Size = new Size(64, 64);
-            btnCell_5_3.TabIndex = 45;
-            btnCell_5_3.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_4
-            // 
-            btnCell_5_4.BackColor = SystemColors.Window;
-            btnCell_5_4.Enabled = false;
-            btnCell_5_4.FlatStyle = FlatStyle.Flat;
-            btnCell_5_4.Location = new Point(282, 388);
-            btnCell_5_4.Name = "btnCell_5_4";
-            btnCell_5_4.Size = new Size(64, 64);
-            btnCell_5_4.TabIndex = 46;
-            btnCell_5_4.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_5
-            // 
-            btnCell_5_5.BackColor = SystemColors.Window;
-            btnCell_5_5.Enabled = false;
-            btnCell_5_5.FlatStyle = FlatStyle.Flat;
-            btnCell_5_5.Location = new Point(352, 388);
-            btnCell_5_5.Name = "btnCell_5_5";
-            btnCell_5_5.Size = new Size(64, 64);
-            btnCell_5_5.TabIndex = 47;
-            btnCell_5_5.UseVisualStyleBackColor = false;
-            // 
-            // btnCell_5_6
-            // 
-            btnCell_5_6.BackColor = SystemColors.Window;
-            btnCell_5_6.Enabled = false;
-            btnCell_5_6.FlatStyle = FlatStyle.Flat;
-            btnCell_5_6.Location = new Point(422, 388);
-            btnCell_5_6.Name = "btnCell_5_6";
-            btnCell_5_6.Size = new Size(64, 64);
-            btnCell_5_6.TabIndex = 48;
-            btnCell_5_6.UseVisualStyleBackColor = false;
-            // 
-            // Form1
+            // Game
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -761,10 +767,9 @@
             Controls.Add(lblCurrentPlayer);
             Controls.Add(pnlGameBoard);
             FormBorderStyle = FormBorderStyle.FixedSingle;
-            Name = "Form1";
+            Name = "Game";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Игра";
-            Load += Form1_Load;
             pnlGameBoard.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
